@@ -1,0 +1,14 @@
+[package]
+name = "rust-doxite-validation"
+version = "0.1.0"
+description = "Hosted documentation proof fixture for rust-project-common."
+authors = []
+license = "Apache-2.0"
+edition = "2024"
+rust-version = "1.98"
+readme = "README.md"
+documentation = "https://docs.rs/rust-doxite-validation/"
+include = ["src/**", "data/**", "Cargo.toml", "Cargo.lock", "CHANGELOG.md", "README.md", "LICENSE.txt", "documentation/**"]
+[lib]
+name = "rust_doxite_validation"
+path = "src/lib.rs"
