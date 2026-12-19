@@ -4,7 +4,6 @@ _src_path: /tmp/candidate-tree
 authors: ''
 cpu_architectures:
 - x86_64
-- arm64
 crate_name: rust-doxite-validation
 crate_shape:
 - library
@@ -19,7 +18,6 @@ enable_publication: false
 gh_owner: emcd
 operating_systems:
 - linux
-- macos
 project_name: rust-doxite-validation
 rust_version: '1.98'
 workspace_mode: none

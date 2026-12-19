@@ -76,13 +76,3 @@ guide](https://emcd.github.io/documentation-common/v1/sphinx-html/common/contrib
 ## License 📄
 
 This project is licensed under the terms of the Apache-2.0 license.
-
-Proof version 0.2.0.
-
-Proof version 0.3.0.
-
-Proof version 0.4.0.
-
-Proof version 0.5.0.
-
-Proof version 0.6.0.
