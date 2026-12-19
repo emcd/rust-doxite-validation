@@ -80,3 +80,5 @@ This project is licensed under the terms of the Apache-2.0 license.
 Proof version 0.2.0.
 
 Proof version 0.3.0.
+
+Proof version 0.4.0.
