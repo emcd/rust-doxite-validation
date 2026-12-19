@@ -86,3 +86,5 @@ Proof version 0.9.0.
 Proof version 0.10.0.
 
 Proof version 0.11.0.
+
+Proof version 0.12.0.
